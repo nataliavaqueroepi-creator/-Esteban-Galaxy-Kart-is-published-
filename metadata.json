@@ -1,0 +1,6 @@
+{
+  "name": "¡Esteban Galaxy Kart!",
+  "description": "Videojuego espacial de carreras de karts diseñado especialmente para Esteban, con pistas arcoíris, poderes estelares, villanos clásicos y casco espacial personalizado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
